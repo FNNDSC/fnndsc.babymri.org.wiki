@@ -123,7 +123,10 @@ Next rows should contain the following:
 * **text**: text to be displayed. Leave empty if image only.
 * **image**: image to be displayed. Leave empty if text only.
 * **class**: change the default appearance. See possible [values](https://docs.google.com/a/babymri.org/spreadsheets/d/1PKjWVTxDCcZMZ-u_olb70yWPMCRWtMb2pv2JXO8FCYE/edit#gid=0) and [result](http://nicolasrannou.github.io/webapp-core/components/webapp-core/demo.html#demo/home)
-
+* **palettebg**: primary | accent : palette to be used for the background color.
+* **colorbg**: light | normal | dark | bw | wb : variation to be used for the background color.
+* **palettefont**: primary | accent : palette to be used for the font color.
+* **colorfont**: light | normal | dark | bw | wb : variation to be used for the font color.
 `
 **Pro tip**: Add an empty "text" row with "text_spacer" class at the end of the spreadsheet to ensure it resizes properly.
 `
