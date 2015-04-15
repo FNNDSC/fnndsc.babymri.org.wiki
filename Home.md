@@ -1,7 +1,5 @@
 Welcome to the fnndsc.babymri.org wiki!
 
-In this page, we will tell you all you need to know to edit the google spreadsheet.
-
 ## Getting started...
 
 ### Understanding how the website is built
