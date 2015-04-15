@@ -107,4 +107,15 @@ pageObj = [{id:'home',
 ```
 ### Sheets location
 
-### Understanding the colors
+All the spreadsheets are stored on google drive:
+https://drive.google.com/drive/u/1/folders/0B8u7h0aKnydhZm1qcGY3eW42UmM
+
+The naming convention of a spreadsheet is chapterId-pageId.
+
+For instance, the spreadsheet which is used to fill the "Home" page in the "Welcome" chapter is welcome-home.
+
+### Edit Home-Element Sheet
+
+### Edit Members-Element Sheet
+
+### Edit Contact-Element Sheet
