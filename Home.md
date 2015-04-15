@@ -80,13 +80,13 @@ styleObj = {primary: {
 
 ### Chapter pages
 
-That but most important piece are the pages.
+That but most important piece are the pages. A page object is composed of:
 
 * **Label**: The text will appear in the website when we reference the chapter (in the toolbar for instance)
 * **Element**: Which template element will be used for this page
 * **Key**: key which is the location of the related google spreadsheet
 
-So far we have 3 different template elements. Members and contact elements are based on the home element and allow use to display more things such a member cards and maps.
+So far we have 3 different template elements. Home element is the base element. Members and contact elements are based on the home element and allow use to display more things such a member cards and maps.
 
 * **home-element**: http://fnndsc.github.io/fnndsc.babymri.org/#nirs/introduction
 * **members-element**: http://fnndsc.github.io/fnndsc.babymri.org/#mri/members
