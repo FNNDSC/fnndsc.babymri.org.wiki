@@ -6,6 +6,8 @@ Welcome to the fnndsc.babymri.org wiki!
 
 All the logic to build the website can be found at: https://github.com/FNNDSC/fnndsc.babymri.org/blob/master/app/scripts/app.js
 
+We take care of the navigation bars,responsivness, etc. You just worry about the content!
+
 ### Chapter
 
 The website is divided in chapters.
@@ -77,6 +79,18 @@ styleObj = {primary: {
 ```
 
 ### Chapter pages
+
+That but most important piece are the pages.
+
+* **Label**: The text will appear in the website when we reference the chapter (in the toolbar for instance)
+* **Element**: Which template element will be used for this page
+* **Key**: key which is the location of the related google spreadsheet
+
+So far we have 3 different template elements. Members and contact elements are based on the home element and allow use to display more things such a member cards and maps.
+
+* **home-element**: http://fnndsc.github.io/fnndsc.babymri.org/#nirs/introduction
+* **members-element**: http://fnndsc.github.io/fnndsc.babymri.org/#mri/members
+* **contact-element**: http://fnndsc.github.io/fnndsc.babymri.org/#meg/contact
 
 ```javascript
 pageObj = [{id:'home',
