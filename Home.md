@@ -127,11 +127,29 @@ Next rows should contain the following:
 * **colorbg**: light | normal | dark | bw | wb : variation to be used for the background color.
 * **palettefont**: primary | accent : palette to be used for the font color.
 * **colorfont**: light | normal | dark | bw | wb : variation to be used for the font color.
+
 `
 **Pro tip**: Add an empty "text" row with "text_spacer" class at the end of the spreadsheet to ensure it resizes properly.
 `
+
+`
+**Pro tip2**: Add an empty "text" row between elements if you want more spacing.
+`
+
 ### Editing Members-Element Sheet
-...same as home-element, plus the "member" type.
+
+**First row should always contains additional entries from Home-Element: firstname, middlename, lastname, title, more, department, hospital, phoneoffice, phonecell, locationstreet, locationcity, picture**
+
+Those new entries are used only if the new type **member** is specified.
+
+* **type**: text | image | text_image | **member**: member type creates a card element for this row. If the user clicks on the card, it goes to full screen mode.
 
 ### Edit Contact-Element Sheet
-...same as home-element, plus the "member" type.
+
+**First row should always contains additional entries from Home-Element: latitude, longitude**
+
+Those new entries are used only if the new type **location** is specified.
+
+* **type**: text | image | text_image | **location** | **person**: **location** creates a google map with the webpage, center on latitude and longitude coordinates. **person** creates a contact section with provided member information (name, position, phone number, etc.)
+
+http://fnndsc.github.io/fnndsc.babymri.org/#meg/contact
