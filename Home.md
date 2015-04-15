@@ -14,8 +14,8 @@ The website is divided in chapters.
 Each chapter has defined property such as label, style and pages.
 
 * **Label**: The text will appear in the website when we reference the chapter (in the toolbar for instance)
-* **Style**: The color scheme we will be using (see next section)
-* **Pages**: The pages which will be inside this chapter
+* **Style**: The color scheme we will be using in this chapter (see next section)
+* **Pages**: The pages which will be inside this chapter (see next section)
 
 ```javascript
 chapter1 = {id: 'welcome',
