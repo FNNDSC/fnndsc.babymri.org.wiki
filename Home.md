@@ -99,8 +99,8 @@ pageObj = [{id:'home',
             key: '1ZIXvH4lmPGYzGkVxbfBvr-kc6dbIiqwbs95VcjqvzWY'
            },
            {id:'challenges',
-            label: 'Challenges',
-            element: 'home-element',
+            label: 'Cool Team',
+            element: 'member-element',
             key: '1UDJ_SgF744k_xK90iISx7Gxt_-luxD7W8bvVB-f6jW8'
            }
         ];
