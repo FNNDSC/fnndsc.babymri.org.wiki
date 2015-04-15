@@ -2,9 +2,11 @@ Welcome to the fnndsc.babymri.org wiki!
 
 ## Getting started...
 
+... understanding how the website is built...
+
 All the logic to build the website can be found at: https://github.com/FNNDSC/fnndsc.babymri.org/blob/master/app/scripts/app.js
 
-### Understanding how the website is built
+### Chapter
 
 The website is divided in chapters.
 Each chapter has defined property such as label, style and pages.
