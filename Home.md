@@ -116,7 +116,15 @@ For instance, the spreadsheet which is used to fill the "Home" page in the "Welc
 
 ### Editing Home-Element Sheet
 
-Columns: type, text, image	class	palettebg	colorbg	palettefont	colorfont
+Columns:
+
+Add/re-order rows below to modify the content of the page.
+
+**First row should always contains the following entries: type, text, image, class, palettebg, colorbg, palettefont, colorfont.**
+
+* **type**: text | image | text_image : this entry is text only, image only or text and an image.
+* **text**: text to be displayed. Leave empty if image only.
+* **image**: image to be displayed. Leave empty if text only.
 
 ### Editing Members-Element Sheet
 ...same as home-element, plus the "member" type.
