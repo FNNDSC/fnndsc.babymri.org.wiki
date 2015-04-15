@@ -114,8 +114,12 @@ The naming convention of a spreadsheet is chapterId-pageId.
 
 For instance, the spreadsheet which is used to fill the "Home" page in the "Welcome" chapter is welcome-home.
 
-### Edit Home-Element Sheet
+### Editing Home-Element Sheet
 
-### Edit Members-Element Sheet
+Columns: type, text, image	class	palettebg	colorbg	palettefont	colorfont
+
+### Editing Members-Element Sheet
+...same as home-element, plus the "member" type.
 
 ### Edit Contact-Element Sheet
+...same as home-element, plus the "member" type.
