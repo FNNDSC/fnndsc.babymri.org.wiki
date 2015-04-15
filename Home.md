@@ -9,9 +9,9 @@ All the logic to build the website can be found at: https://github.com/FNNDSC/fn
 The website is divided in chapters.
 Each chapter has defined property such as label, style and pages.
 
-**Label**: The text will appear in the website when we reference the chapter (in the toolbar for instance)
-**Style**: The color scheme we will be using (see next section)
-**Pages**: The pages which will be inside this chapter
+* **Label**: The text will appear in the website when we reference the chapter (in the toolbar for instance)
+* **Style**: The color scheme we will be using (see next section)
+* **Pages**: The pages which will be inside this chapter
 
 ```javascript
 chapter1 = {id: 'welcome',
