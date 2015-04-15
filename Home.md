@@ -80,7 +80,7 @@ styleObj = {primary: {
 
 ### Chapter pages
 
-That but most important piece are the pages. A page object is composed of:
+Last but not the least are the pages. A page object is composed of:
 
 * **Label**: The text will appear in the website when we reference the chapter (in the toolbar for instance)
 * **Element**: Which template element will be used for this page
