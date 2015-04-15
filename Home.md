@@ -10,7 +10,8 @@ The pages which compose the website are defined there: https://github.com/FNNDSC
 
 The website is divided in chapters.
 Each chapter has defined property such as a name, a color scheme and pages.
-`
+
+```javascript
 chapter1 = {id: 'welcome',
             label: 'Welcome',
             style: {
@@ -61,7 +62,7 @@ chapter1 = {id: 'welcome',
               key: '1UDJ_SgF744k_xK90iISx7Gxt_-luxD7W8bvVB-f6jW8'
             }
         };
-`
+```
 
 
 ### Sheets location
