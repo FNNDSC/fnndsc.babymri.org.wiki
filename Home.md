@@ -116,15 +116,13 @@ For instance, the spreadsheet which is used to fill the "Home" page in the "Welc
 
 ### Editing Home-Element Sheet
 
-Columns:
-
-Add/re-order rows below to modify the content of the page.
-
 **First row should always contains the following entries: type, text, image, class, palettebg, colorbg, palettefont, colorfont.**
 
+Next rows should contain the following:
 * **type**: text | image | text_image : this entry is text only, image only or text and an image.
 * **text**: text to be displayed. Leave empty if image only.
 * **image**: image to be displayed. Leave empty if text only.
+* **class**: change the default appearance. See possible [values](https://docs.google.com/a/babymri.org/spreadsheets/d/1PKjWVTxDCcZMZ-u_olb70yWPMCRWtMb2pv2JXO8FCYE/edit#gid=0) and [result](http://nicolasrannou.github.io/webapp-core/components/webapp-core/demo.html#demo/home)
 
 ### Editing Members-Element Sheet
 ...same as home-element, plus the "member" type.
