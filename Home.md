@@ -121,7 +121,7 @@ For instance, the spreadsheet which is used to fill the "Home" page in the "Welc
 Next rows should contain the following:
 * **type**: text | image | text_image : this entry is text only, image only or text and an image.
 * **text**: text to be displayed. Leave empty if image only.
-* **image**: image to be displayed. Leave empty if text only.
+* **image**: url of image to be displayed. Leave empty if text only.
 * **class**: change the default appearance. See possible [values](https://docs.google.com/a/babymri.org/spreadsheets/d/1PKjWVTxDCcZMZ-u_olb70yWPMCRWtMb2pv2JXO8FCYE/edit#gid=0) and [result](http://nicolasrannou.github.io/webapp-core/components/webapp-core/demo.html#demo/home)
 * **palettebg**: primary | accent : palette to be used for the background color.
 * **colorbg**: light | normal | dark | bw | wb : variation to be used for the background color.
