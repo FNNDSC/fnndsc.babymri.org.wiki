@@ -136,6 +136,8 @@ Next rows should contain the following:
 **Pro tip2**: Add an empty "text" row between elements if you want more spacing.
 `
 
+Live example: http://nicolasrannou.github.io/webapp-core/components/webapp-core/demo.html#demo/home
+
 ### Editing Members-Element Sheet
 
 **First row should always contains additional entries from Home-Element: firstname, middlename, lastname, title, more, department, hospital, phoneoffice, phonecell, locationstreet, locationcity, picture**
@@ -145,6 +147,8 @@ Those new entries are used only if the new type **member** is specified.
 * **type**: text | image | text_image | **member**
 
 **member** type creates a card element for this row. If the user clicks on the card, it goes to full screen mode.
+
+Live example: http://nicolasrannou.github.io/webapp-core/components/webapp-core/demo.html#mri/members
 
 ### Edit Contact-Element Sheet
 
@@ -158,4 +162,4 @@ Those new entries are used only if the new type **location** is specified.
 
 **person** creates a contact section with provided member information (name, position, phone number, etc.)
 
-http://fnndsc.github.io/fnndsc.babymri.org/#meg/contact
+Live example: http://fnndsc.github.io/fnndsc.babymri.org/#meg/contact
