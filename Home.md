@@ -142,7 +142,9 @@ Next rows should contain the following:
 
 Those new entries are used only if the new type **member** is specified.
 
-* **type**: text | image | text_image | **member**: member type creates a card element for this row. If the user clicks on the card, it goes to full screen mode.
+* **type**: text | image | text_image | **member**
+
+**member** type creates a card element for this row. If the user clicks on the card, it goes to full screen mode.
 
 ### Edit Contact-Element Sheet
 
@@ -150,6 +152,10 @@ Those new entries are used only if the new type **member** is specified.
 
 Those new entries are used only if the new type **location** is specified.
 
-* **type**: text | image | text_image | **location** | **person**: **location** creates a google map with the webpage, center on latitude and longitude coordinates. **person** creates a contact section with provided member information (name, position, phone number, etc.)
+* **type**: text | image | text_image | **location** | **person**
+
+**location** creates a google map with the webpage, center on latitude and longitude coordinates.
+
+**person** creates a contact section with provided member information (name, position, phone number, etc.)
 
 http://fnndsc.github.io/fnndsc.babymri.org/#meg/contact
