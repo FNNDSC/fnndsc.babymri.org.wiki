@@ -1,4 +1,4 @@
-Beef up the `fancy-element.html`.
+Beef up the `fancy-element.html` from [the section page](https://github.com/FNNDSC/fnndsc.babymri.org/wiki/add-section).
 
     cd fancy-element/
     vim fancy-element.html
