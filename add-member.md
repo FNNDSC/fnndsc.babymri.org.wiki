@@ -24,11 +24,7 @@ For instance to add a member that belongs is `Alumni` and used to work in the `M
     'city': 'Boston, 02120 MA',
     'country': 'United States',
     'publications': 'https://hms-harvard.academia.edu/MrCool',
-    'MRITeam': true,
-    'MEGTeam': true,
-    'NIRSTeam': false,
-    'DEVTeam': false,
-    'AlumniTeam': true,
+    'team': ['mri', 'meg', 'alumni'],
 },
 
 ```
