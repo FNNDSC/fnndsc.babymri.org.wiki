@@ -206,9 +206,9 @@ There is quite a bit going on there to give you a quick idea of the markup while
 
 Note that `<dom-module id="xray-overview">` and `is: 'xray-overview',` both refer to `xray-overview`
 
-### 4. Reference the page in the left navigation drawer
+### 4. Reference the `xray-overview` in the left navigation drawer
 
-
+We already did that while creating the "X-Ray" section [here](https://github.com/FNNDSC/fnndsc.babymri.org/wiki/add-section#add-a-submenu).
 ### 5. Add the pages in the `polymer.json` fragments to make sure the build works.
 
 Before deploying the website, we "build" it in order to minimize and optimize the code.
