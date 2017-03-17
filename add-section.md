@@ -19,7 +19,6 @@
 
 The element should contain the following code:
 
-Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: 'xray',` that must all reference `xray`.
 ``` html
 
 <link rel="import" href="../../bower_components/polymer/polymer.html">
@@ -57,7 +56,9 @@ Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: '
 
 ```
 
-### 3.Update the of `fnndsc-app.html`.
+Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: 'xray',` that must all reference `xray`.
+
+### 3.Update the content of `fnndsc-app.html`.
 
     cd src/
     vim fnndsc-app.html
@@ -68,7 +69,7 @@ Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: '
 <paper-submenu>
     <paper-icon-item class="menu-trigger">
     <iron-icon icon="icons:star" item-icon></iron-icon>
-    FANCY
+    X-ray
     </paper-icon-item>
     <paper-menu class="menu-content">
     <a data-route="fancy/overview" href$="{{prefixUrl}}/fancy/overview" on-tap="_scrollTop">
@@ -78,7 +79,7 @@ Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: '
 </paper-submenu>
 
 <!-- Add element in iron-pages-->
-<fancy-element name="fancy" current-section="[[page]]" route="[[subroute]]"></fancy-element>
+<xray-element name="xray" current-section="[[page]]" route="[[subroute]]"></xray-element>
 ```
 
 ### 4. Add the section in the `polymer.json` fragments to make sure the build works.
