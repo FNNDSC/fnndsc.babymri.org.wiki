@@ -12,7 +12,7 @@
     cd src/
     mkdir xray-element/
 
-Create a base element in this directory
+### 2. Create a base element in this directory
 
     cd xray-element/
     vim xray-element.html
@@ -57,7 +57,7 @@ Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: '
 
 ```
 
-### 2.Update the of `fnndsc-app.html`.
+### 3.Update the of `fnndsc-app.html`.
 
     cd src/
     vim fnndsc-app.html
@@ -81,7 +81,7 @@ Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: '
 <fancy-element name="fancy" current-section="[[page]]" route="[[subroute]]"></fancy-element>
 ```
 
-Add the section in the `polymer.json` fragments to make sure the build works.
+### 4. Add the section in the `polymer.json` fragments to make sure the build works.
 
     cd fnndsc.babymri.org/
     vim polymer.json
