@@ -1,7 +1,15 @@
-Beef up the `fancy-element.html` from [the section page](https://github.com/FNNDSC/fnndsc.babymri.org/wiki/add-section).
+**Study case:** Add a "Overview" page in the "X-ray" section to the website.
 
-    cd fancy-element/
-    vim fancy-element.html
+**Duration:** 25mn.
+
+**Author:** Nicolas Rannou.
+
+### 1. Beef up the `xray-element.html` from [the section page](https://github.com/FNNDSC/fnndsc.babymri.org/wiki/add-section).
+
+    cd xray-element/
+    vim xray-element.html
+
+`xray-element.html` should contain the following code.
 
 ``` html
 
@@ -13,7 +21,7 @@ Beef up the `fancy-element.html` from [the section page](https://github.com/FNND
 
 <link rel="import" href="../common-element/section-behavior.html">
 
-<dom-module id="fancy-element">
+<dom-module id="xray-element">
   <template>
     <style>
       :host {
@@ -46,20 +54,20 @@ Beef up the `fancy-element.html` from [the section page](https://github.com/FNND
             attr-for-selected="name"
             fallback-selection="error404"
             role="main">
-            <mri-overview name="overview"></mri-overview>
-            <mri-error404 name="error404"></mri-error404>
+            <xray-overview name="overview"></xray-overview>
+            <xray-error404 name="error404"></xray-error404>
         </iron-pages>
 
   </template>
 
   <script>
     Polymer({
-      is: 'fancy-element',
+      is: 'xray-element',
       behaviors: [SectionBehavior],
       properties: {
         section: {
           type: String,
-          value: 'fancy',
+          value: 'xray',
         },
       },
     });
@@ -68,18 +76,67 @@ Beef up the `fancy-element.html` from [the section page](https://github.com/FNND
 
 ```
 
-Add `fancy-overview.html` page.
+Notice that we now have a `xray-overview` and a `xray-error404` pages listed.
+```
+    <iron-pages fullbleed
+            selected="[[page]]"
+            attr-for-selected="name"
+            fallback-selection="error404"
+            role="main">
+            <xray-overview name="overview"></xray-overview>
+            <xray-error404 name="error404"></xray-error404>
+        </iron-pages>
+```
 
-    cd fancy-element/
-    vim fancy-overview.html
+`xray-overview` is the new page we will be creating.
+
+`xray-error404` is a fallback page that you may have to create if not there yet. The user gets redirected to this page if something goes wrong during routing and should not worry about it as long that is exists.
+
+### 2. Add `xray-error404` page if it doesn't exist
+
+    cd xray-element/
+    vim xray-error404.html
 
 ``` html
 
 <link rel="import" href="../../bower_components/polymer/polymer.html">
 
+<dom-module id="xray-error404">
+  <template>
+    <style>
+      :host {
+        display: block;
+
+        padding: 10px 20px;
+      }
+    </style>
+    Oops you hit a XRay 404. <a href="/">Head back to home.</a>
+  </template>
+
+  <script>
+    Polymer({
+      is: 'xray-error404',
+    });
+  </script>
+</dom-module>
+
+```
+
+### 2. Add `xray-overview` page
+
+    cd xray-element/
+    vim xray-overview.html
+
+`xray-overview` should contain the following:
+
+``` html
+
+<link rel="import" href="../../bower_components/polymer/polymer.html">
+
+<link rel="import" href="../common-element/footer-element.html">
 <link rel="import" href="../common-element/common-styles.html">
 
-<dom-module id="fancy-overview">
+<dom-module id="xray-overview">
   <template>
     <style include="common-styles"></style>
     <style>
@@ -90,7 +147,7 @@ Add `fancy-overview.html` page.
 
     <article class="flow">
       <header class="center">
-        <h1 class="maxflow centerText">Welcome to the DEV Team</h1>
+        <h1 class="maxflow centerText">Welcome to the XRay Overview</h1>
         <h2 class="maxflow ">@ FNNDSC</h2>
       </header>
 
@@ -130,52 +187,24 @@ Add `fancy-overview.html` page.
 
       </main>
 
-      <footer class="center">
-        <h4 class="maxflow">Copyright</h4>
-        <p class="maxflow">FNNDSC 2017</p>
-      </footer>
+      <footer-element></footer-element>
+
     </article>
 
   </template>
 
   <script>
     Polymer({
-      is: 'fancy-overview',
+      is: 'xray-overview',
     });
   </script>
 </dom-module>
 
 ```
 
-Add a `fancy-error404.html` page.
+There is quite a bit going on there to give you a quick idea of the markup while editing the code.
 
-    cd fancy-element/
-    vim fancy-error404.html
-
-``` html
-
-<link rel="import" href="../../bower_components/polymer/polymer.html">
-
-<dom-module id="fancy-error404">
-  <template>
-    <style>
-      :host {
-        display: block;
-
-        padding: 10px 20px;
-      }
-    </style>
-    Oops you hit a Fancy 404. <a href="/">Head back to home.</a>
-  </template>
-
-  <script>
-    Polymer({
-      is: 'fancy-error404',
-    });
-  </script>
-</dom-module>
-
-```
+Note that `<dom-module id="xray-overview">` and `is: 'xray-overview',` both refer to `xray-overview`
 
 Add the pages in the `polymer.json` fragments to make sure the build works.
 
