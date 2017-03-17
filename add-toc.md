@@ -1,4 +1,4 @@
-**Study case:** Add a table of contens in the "Overview" page of the "X-ray" section.
+**Study case:** Add a table of content in the "Overview" page of the "X-ray" section.
 
 **Duration:** 15mn.
 
