@@ -63,6 +63,12 @@ Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: '
     cd src/
     vim fnndsc-app.html
 
+You should add the following snippets in the file:
+
+#### Add a submenu
+
+You need to add a `submenu` that refers to the `xray` element in order for a new entry to appear in the left navigation drawer.
+
 ``` html
 
 <!-- Add submenu-->
@@ -72,11 +78,27 @@ Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: '
     X-ray
     </paper-icon-item>
     <paper-menu class="menu-content">
-    <a data-route="fancy/overview" href$="{{prefixUrl}}/fancy/overview" on-tap="_scrollTop">
+    <a data-route="xray/overview" href$="{{prefixUrl}}/xray/overview" on-tap="_scrollTop">
         <paper-item>Overview</paper-item>
     </a>
     </paper-menu>
 </paper-submenu>
+
+```
+
+Notice that:
+
+- `X-ray` is the label that will appear in the left drawer.
+- "icons:star" is the icon that will appear in the drawer before the label. All available icons are listed [here](https://www.webcomponents.org/element/PolymerElements/iron-icons/demo/demo/index.html).
+- We added a link for the "Overview" page of the `xray` section. See [here](https://github.com/FNNDSC/fnndsc.babymri.org/wiki/add-page) for more information on adding a page to a section.
+
+```
+    <a data-route="xray/overview" href$="{{prefixUrl}}/xray/overview" on-tap="_scrollTop">
+        <paper-item>Overview</paper-item>
+    </a>
+```
+
+``` html
 
 <!-- Add element in iron-pages-->
 <xray-element name="xray" current-section="[[page]]" route="[[subroute]]"></xray-element>
