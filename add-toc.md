@@ -11,16 +11,18 @@ Adding a behavior to an element gives it super powers. Adding `TOCBehavior` to t
 Import the `TOC` behavior in `xray-overview.html`, by adding `<link rel="import" href="../common-element/toc-behavior.html">` at the top of the page, **AFTER** `<link rel="import" href="../../bower_components/polymer/polymer.html">`.
 
 ```html
+
 <link rel="import" href="../../bower_components/polymer/polymer.html">
 ...
-
 <link rel="import" href="../common-element/toc-behavior.html">
-
+...
+<dom-module id="xray-overview">
 ...
 
 ```
 
 Add the `TOC` behavior to the element definition:
+
 ```javascript
 
 Polymer({
@@ -30,7 +32,9 @@ Polymer({
 
 ```
 
-Add some markup. Make sure the `href` and `label` of the `li` match the `id` of the element we want to scroll to on click.
+### 2. Add markup.
+
+Make sure the `href` and `label` of the `li` match the `id` of the element we want to scroll to on click.
 
 ```html
 
