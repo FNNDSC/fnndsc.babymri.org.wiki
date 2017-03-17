@@ -1,19 +1,31 @@
-Create a directory that contains the section.
+
+
+**Study case:** Add a new "X-ray" section to the website.
+
+**Duration:** 15mn.
+
+**Author:** Nicolas Rannou.
+
+
+### 1. Create a directory that will contain the section.
 
     cd src/
-    mkdir fancy-element/
+    mkdir xray-element/
 
-Create base element into this directory
+Create a base element in this directory
 
-    cd fancy-element/
-    vim fancy-element.html
+    cd xray-element/
+    vim xray-element.html
 
+The element should contain the following code:
+
+Notice the `<dom-module id="xray-element">`, `is: 'xray-element',` and `value: 'xray',` that must all reference `xray`.
 ``` html
 
 <link rel="import" href="../../bower_components/polymer/polymer.html">
 <link rel="import" href="../common-element/section-behavior.html">
 
-<dom-module id="fancy-element">
+<dom-module id="xray-element">
   <template>
     <style>
       :host {
@@ -25,18 +37,18 @@ Create base element into this directory
     </style>
 
 
-    Hello fancy-element.
+    Hello xray-element.
 
   </template>
 
   <script>
     Polymer({
-      is: 'fancy-element',
+      is: 'xray-element',
       behaviors: [SectionBehavior],
       properties: {
         section: {
           type: String,
-          value: 'fancy',
+          value: 'xray',
         },
       },
     });
@@ -45,7 +57,7 @@ Create base element into this directory
 
 ```
 
-Update the of `fnndsc-app.html`.
+### 2.Update the of `fnndsc-app.html`.
 
     cd src/
     vim fnndsc-app.html
