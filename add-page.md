@@ -206,9 +206,16 @@ There is quite a bit going on there to give you a quick idea of the markup while
 
 Note that `<dom-module id="xray-overview">` and `is: 'xray-overview',` both refer to `xray-overview`
 
-Add the pages in the `polymer.json` fragments to make sure the build works.
+### 4. Reference the page in the left navigation drawer
 
-    cd fnndsc.babymri.org
+
+### 5. Add the pages in the `polymer.json` fragments to make sure the build works.
+
+Before deploying the website, we "build" it in order to minimize and optimize the code.
+
+Building requires all pages to be listed in the `polymer.json` configuration file.
+
+    cd fnndsc.babymri.org/
     vim polymer.json
 
 ``` json
@@ -218,9 +225,9 @@ Add the pages in the `polymer.json` fragments to make sure the build works.
   "shell": "src/fnndsc-app.html",
   "fragments": [
     ...,
-    "src/fancy-element/fancy-element.html",
-    "src/fancy-element/fancy-overview.html",
-    "src/fancy-element/fancy-error404.html"
+    "src/xray-element/xray-element.html",
+    "src/xray-element/xray-overview.html",
+    "src/xray-element/xray-error404.html"
   ],
 
 ```
