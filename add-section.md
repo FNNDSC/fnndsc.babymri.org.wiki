@@ -98,13 +98,21 @@ Notice that:
     </a>
 ```
 
+#### Add the `xray` base element page
+
 ``` html
 
 <!-- Add element in iron-pages-->
 <xray-element name="xray" current-section="[[page]]" route="[[subroute]]"></xray-element>
 ```
 
+`xray-element` refers to the base element we created previously and `name="xray"` is required for more advanced functionnalities (url routing).
+
 ### 4. Add the section in the `polymer.json` fragments to make sure the build works.
+
+Before deploying the website, we "build" it in order to minimize and optimize the code.
+
+Building requires all pages to be listed in the `polymer.json` configuration file.
 
     cd fnndsc.babymri.org/
     vim polymer.json
@@ -116,7 +124,7 @@ Notice that:
   "shell": "src/fnndsc-app.html",
   "fragments": [
     ...,
-    "src/fancy-element/fancy-element.html"
+    "src/xray-element/fancy-element.html"
   ],
 
 ```
