@@ -3,20 +3,23 @@
 
 #### Build the application
 ```
-fnndsc.babymri.org(master)$ polymer build
-```
-
-#### Move build to server location (replace me by your username)
-```
-fnndsc.babymri.org(master)$ scp -rv build/default/* me@fnndsc.childrens.harvard.edu:/var/www/html/
+me@mylaptop$> cd ~/src/fnndsc.babymri.org
+me@mylaptop$> polymer build
 ```
 
 #### TURN OFF FORCED HTTPS (for now)
+```
+me@mylaptop$> vim index.html
+// uncomment when https connection setup
+//
+// if (window.location.hostname === 'fnndsc.childrens.harvard.edu') {
+//  'https:'!==window.location.protocol&&(window.location.protocol='https');
+// }
+````
 
 #### Add .htaccess for proper client side routing
 ```
-me@fnndsc.childrens.harvard.edu$> cd /var/www/html/
-me@fnndsc.childrens.harvard.edu$> vim .htaccess
+me@mylaptop$> vim .htaccess
 <Content of .htaccess>
 <IfModule mod_rewrite.c>
         Options +FollowSymLinks
@@ -26,6 +29,12 @@ me@fnndsc.childrens.harvard.edu$> vim .htaccess
         RewriteCond %{REQUEST_FILENAME} !-d
         RewriteRule (.*) index.html
 </IfModule>
+```
+
+#### Move build to server
+(replace `me` and `server` as needed)
+```
+me@mylaptop$> scp -rv build/default/* me@server:/var/www/html/
 ```
 
 ### Apache2 server setup
