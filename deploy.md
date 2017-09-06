@@ -6,11 +6,27 @@
 fnndsc.babymri.org(master)$ polymer build
 ```
 
-#### Move build to target location (replace me by your username)
+#### Move build to server location (replace me by your username)
 ```
 fnndsc.babymri.org(master)$ scp -rv build/default/* me@fnndsc.childrens.harvard.edu:/var/www/html/
 ```
 
+#### TURN OFF FORCED HTTPS (for now)
+
+#### Add .htaccess for proper client side routing
+```
+me@fnndsc.childrens.harvard.edu$> cd /var/www/html/
+me@fnndsc.childrens.harvard.edu$> vim .htaccess
+<Content of .htaccess>
+<IfModule mod_rewrite.c>
+        Options +FollowSymLinks
+        IndexIgnore */*
+        RewriteEngine On
+        RewriteCond %{REQUEST_FILENAME} !-f
+        RewriteCond %{REQUEST_FILENAME} !-d
+        RewriteRule (.*) index.html
+</IfModule>
+```
 
 ### Apache2 server setup
 
