@@ -7,7 +7,7 @@ me@mylaptop$> cd ~/src/fnndsc.babymri.org
 me@mylaptop$> polymer build
 ```
 
-#### TURN OFF FORCED HTTPS (for now)
+#### turn OFF auto https (for now)
 ```
 me@mylaptop$> vim index.html
 // uncomment when https connection setup
