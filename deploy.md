@@ -59,3 +59,26 @@ me@fnndsc.childrens.harvard.edu$> sudo vim /etc/apache2/apache2.conf
 ```
 me@fnndsc.childrens.harvard.edu$> sudo service apache2 restart
 ```
+
+#### HTTPS Setup
+Enable ssl
+
+```
+sudo a2enmod ssl
+```
+
+```
+[root@fnndsc:x86_64-Linux]...2/sites-enabled#>ln -s ../sites-available/default-ssl.conf 000-default-ssl.conf
+```
+
+Update keys to:
+```
+                SSLCertificateFile      /etc/ssl/fnndsc_childrens_harvard_edu_interm.cer
+                SSLCertificateKeyFile   /etc/ssl/fnndsc.childrens.harvard.edu.key
+```
+
+Restart apache2
+
+```
+service apache2 restart
+```
