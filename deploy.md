@@ -64,6 +64,10 @@ sudo a2enmod ssl
 Update keys to:
 
 Certs from the CA we use (InCommon) that work with Apache/httpd need an extension of *_cert.cer, and in addition you need the Chain Cert with extrension *_interm.cer.
+
+`/etc/ssl/fnndsc_childrens_harvard_edu_cert.cer` -> X509 Certificate only, Base64 encoded
+
+`/etc/ssl/fnndsc_childrens_harvard_edu_interm.cer` -> X509 Intermediates/root only, Base64 encoded:
 ```
 32                 SSLCertificateFile      /etc/ssl/fnndsc_childrens_harvard_edu_cert.cer
  33                 SSLCertificateKeyFile   /etc/ssl/fnndsc.childrens.harvard.edu.key
