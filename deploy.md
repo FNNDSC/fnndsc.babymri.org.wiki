@@ -7,16 +7,6 @@ me@mylaptop$> cd ~/src/fnndsc.babymri.org
 me@mylaptop$> polymer build
 ```
 
-#### turn OFF auto https (for now)
-```
-me@mylaptop$> vim index.html
-// uncomment when https connection setup
-//
-// if (window.location.hostname === 'fnndsc.childrens.harvard.edu') {
-//  'https:'!==window.location.protocol&&(window.location.protocol='https');
-// }
-````
-
 #### Add .htaccess for proper client side routing
 ```
 me@mylaptop$> vim .htaccess
@@ -72,9 +62,12 @@ sudo a2enmod ssl
 ```
 
 Update keys to:
+
+Certs from the CA we use (InCommon) that work with Apache/httpd need an extension of *_cert.cer, and in addition you need the Chain Cert with extrension *_interm.cer.
 ```
-                SSLCertificateFile      /etc/ssl/fnndsc_childrens_harvard_edu_interm.cer
-                SSLCertificateKeyFile   /etc/ssl/fnndsc.childrens.harvard.edu.key
+32                 SSLCertificateFile      /etc/ssl/fnndsc_childrens_harvard_edu_cert.cer
+ 33                 SSLCertificateKeyFile   /etc/ssl/fnndsc.childrens.harvard.edu.key
+ 43                 SSLCertificateChainFile /etc/ssl/fnndsc_childrens_harvard_edu_interm.cer
 ```
 
 Restart apache2
